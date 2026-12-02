@@ -187,12 +187,11 @@ jobs:
     # version-sensitive surface (addon + blocks browser tests, the reference
     # Storybook's interaction tests, a full Storybook build).
     #
-    # `addon` declares `^10.1.0 || ^11.0.0-rc.0`. The `~10.1.0` entry is
+    # `addon` declares `^10.1.0 || ^11.0.0`. The `~10.1.0` entry is
     # the floor, so a consumer trailing a few minors isn't silently broken.
     # The `^10.6.0` entry is the top of the older major, which the lockfile
     # no longer exercises. The `next` entry is the newest prerelease: the
-    # 11 release candidates today, the forward canary for 12 once its
-    # prereleases appear.
+    # forward canary for the next minor or major.
     #
     # No entry is a required check in the `main` ruleset, so a red
     # canary reports without blocking a merge. Don't add
