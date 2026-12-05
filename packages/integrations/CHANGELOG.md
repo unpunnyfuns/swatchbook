@@ -1,5 +1,11 @@
 # @unpunnyfuns/swatchbook-integrations
 
+## 2.3.2
+
+### Patch Changes
+
+- @unpunnyfuns/swatchbook-core@2.3.2
+
 ## 2.3.1
 
 ### Patch Changes
