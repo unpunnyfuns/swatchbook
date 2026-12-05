@@ -1,5 +1,14 @@
 # @unpunnyfuns/swatchbook-addon
 
+## 2.3.2
+
+### Patch Changes
+
+- 25cdb1a134e71a08adbb1bfa4b5cd4eda40a1b1d: Narrow the Storybook 11 peer range to stable releases: `^10.1.0 || ^11.0.0`.
+- @unpunnyfuns/swatchbook-blocks@2.3.2
+  - @unpunnyfuns/swatchbook-core@2.3.2
+  - @unpunnyfuns/swatchbook-switcher@2.3.2
+
 ## 2.3.1
 
 ### Patch Changes

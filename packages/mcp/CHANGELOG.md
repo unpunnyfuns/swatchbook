@@ -1,5 +1,12 @@
 # @unpunnyfuns/swatchbook-mcp
 
+## 2.3.2
+
+### Patch Changes
+
+- 25cdb1a134e71a08adbb1bfa4b5cd4eda40a1b1d: Bump zod to 4.x and @modelcontextprotocol/sdk to 1.32.
+- @unpunnyfuns/swatchbook-core@2.3.2
+
 ## 2.3.1
 
 ### Patch Changes
